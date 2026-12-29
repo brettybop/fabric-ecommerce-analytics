@@ -1,0 +1,33 @@
+| Source table | Records | Key validation |
+|---|---:|---|
+| Orders | 99,441 | ✅ Single |
+| Customers | 99,441 | ✅ Single |
+| Order Items | 112,650 | ✅ Composite |
+| Payments | 103,886 | ✅ Composite |
+| Products | 32,951 | ✅ Single |
+| Sellers | 3,095 | ✅ Single |
+| Reviews | 99,224 | ✅ Composite |
+| Geolocation | 1,000,163 | Requires aggregation for lookup |
+| Category Translation | 71 | ✅ Single |
+| **Total** | **1,550,922** | |
+
+
+
+
+| Phase | Status |
+|---|---|
+| Project architecture | ✅ Complete |
+| Azure Resource Group | ✅ Complete |
+| Azure ADLS Gen2 storage account | ✅ Complete |
+| Source table profiling | ✅ 9/9 |
+| Initial financial reconciliation | ✅ Complete |
+| Final relationship validation | 🟡 Current |
+| Source documentation and ERD | Next |
+| Azure source data upload | Upcoming |
+| Fabric Data Factory ingestion | Upcoming |
+| Bronze Lakehouse | Upcoming |
+| Silver Lakehouse / PySpark | Upcoming |
+| dbt / Gold Warehouse | Upcoming |
+| Power BI semantic model | Upcoming |
+| REST API integration | Upcoming |
+| CI/CD and monitoring | Upcoming |

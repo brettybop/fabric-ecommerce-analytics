@@ -1,0 +1,53 @@
+# Environment Variables and Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# IDE and Editor Configuration
+.spyproject/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Local Data and Generated Datasets
+/data/
+*.parquet
+*.avro
+*.orc
+*.sqlite
+*.db
+
+# Power BI Local Files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json
+
+# Logs and Temporary Files
+*.log
+*.tmp
+logs/
+temp/
+
+# Operating System and Antivirus
+.DS_Store
+Thumbs.db
+desktop.ini
+_norton_/

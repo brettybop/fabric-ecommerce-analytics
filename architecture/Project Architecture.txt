@@ -1,0 +1,30 @@
+                     SOURCE SYSTEMS
+                           │
+              ┌────────────┴────────────┐
+              │                         │
+       Azure Blob Storage          REST API
+       Historical Olist          Future enrichment
+          CSV files                    │
+              │                         │
+              └────────────┬────────────┘
+                           ↓
+                  FABRIC DATA FACTORY
+                 ingestion/orchestration
+                           ↓
+                     BRONZE LAKEHOUSE
+                   Raw / immutable data
+                           ↓
+                     SILVER LAKEHOUSE
+              Clean / typed / conformed
+                           ↓
+                  DBT Core (SQL transformations, testing, documentation)
+                           ↓     
+                   GOLD DATA WAREHOUSE
+                  Dimensional modeling
+                           ↓
+                  POWER BI SEMANTIC MODEL
+                           ↓
+                     POWER BI REPORT
+                           │
+                           ↓
+                  FUTURE AI / DATA AGENT
